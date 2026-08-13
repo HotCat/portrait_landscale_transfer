@@ -1,0 +1,4 @@
+interface:
+  display_name: "Extract Portrait Video"
+  short_description: "Crop portrait footage from landscape video"
+  default_prompt: "Use $extract-portrait-video to recover the portrait footage from this padded landscape video."
